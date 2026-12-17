@@ -1,0 +1,8 @@
+{
+  "name": "MSU Character Raffle Tracker",
+  "description": "Aplikasi pengumpul dan visualisasi riwayat raffle untuk seluruh karakter dalam satu wallet MapleStory Universe secara lengkap dan real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
